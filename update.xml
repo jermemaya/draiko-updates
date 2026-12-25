@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
     <version>1.0.0.3</version>
-    <url>https://github.com/jermemaya/draiko-updates/releases/download/v1.0.0.3/Setup_Draiko_V12_PRO.exe</url>
+    <url>https://github.com/jermemaya/draiko-updates/releases/download/v1.0.0.3/Setup_Draiko_V12_PRO_1.0.0.3.exe</url>
     <mandatory mode="2">true</mandatory>
     <args>/VERYSILENT /SUPPRESSMSGBOXES /NORESTART /CLOSEAPPLICATIONS /RESTARTAPPLICATIONS</args>
 </item>
